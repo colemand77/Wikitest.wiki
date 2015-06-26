@@ -1,0 +1,3 @@
+## Here's something else I learned about R...
+
+Maybe a way to embed code in this?  Or would you have to link to a shiny app or some other hosted source?
